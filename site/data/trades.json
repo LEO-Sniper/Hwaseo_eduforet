@@ -1,8 +1,8 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-10T19:08:18+09:00",
-  "periodStart": "2026-09-10",
-  "periodEnd": "2026-12-10",
+  "updatedAt": "2026-12-11T07:02:40+09:00",
+  "periodStart": "2026-09-11",
+  "periodEnd": "2026-12-11",
   "source": "국토교통부 아파트 매매 실거래가 자료",
   "trades": [
     {
@@ -26,6 +26,17 @@
       "cancellationDate": null,
       "firstSeenAt": "2026-12-02T07:05:05+09:00",
       "registeredAt": "2026-12-02T07:05:05+09:00"
+    },
+    {
+      "date": "2026-11-25",
+      "area": "59.98",
+      "group": 59,
+      "price": 79000,
+      "floor": "5",
+      "cancelled": false,
+      "cancellationDate": null,
+      "firstSeenAt": "2026-12-11T07:02:40+09:00",
+      "registeredAt": "2026-12-11T07:02:40+09:00"
     },
     {
       "date": "2026-11-20",
@@ -235,17 +246,6 @@
       "cancellationDate": null,
       "firstSeenAt": "2026-10-01T08:07:32+09:00",
       "registeredAt": "2026-10-01T08:07:32+09:00"
-    },
-    {
-      "date": "2026-09-10",
-      "area": "59.98",
-      "group": 59,
-      "price": 81500,
-      "floor": "15",
-      "cancelled": false,
-      "cancellationDate": null,
-      "firstSeenAt": "2026-09-23T08:08:15+09:00",
-      "registeredAt": "2026-09-23T08:08:15+09:00"
     }
   ],
   "seenTrades": {
@@ -256,15 +256,6 @@
       ],
       "registered": [
         "2026-09-21T08:08:15+09:00"
-      ]
-    },
-    "5216a8d9927a06f32a045cefaa62f1daced781a001b1377dbc267ec8d554355c": {
-      "date": "2026-09-10",
-      "firstSeen": [
-        "2026-09-23T08:08:15+09:00"
-      ],
-      "registered": [
-        "2026-09-23T08:08:15+09:00"
       ]
     },
     "3edc06fcf5f801ae401e8cb5f2dcc8bc639b78eb17c0a0e21f1eac5d268683f6": {
@@ -445,6 +436,15 @@
       ],
       "registered": [
         "2026-12-04T06:19:10+09:00"
+      ]
+    },
+    "75d13ed500fec454dd062be53ebd1e233065ecdd8156a37bb760a2924b74a0de": {
+      "date": "2026-11-25",
+      "firstSeen": [
+        "2026-12-11T07:02:40+09:00"
+      ],
+      "registered": [
+        "2026-12-11T07:02:40+09:00"
       ]
     }
   },

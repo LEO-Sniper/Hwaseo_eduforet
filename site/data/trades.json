@@ -1,10 +1,21 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-23T07:05:47+09:00",
-  "periodStart": "2026-09-23",
-  "periodEnd": "2026-12-23",
+  "updatedAt": "2026-12-24T07:06:11+09:00",
+  "periodStart": "2026-09-24",
+  "periodEnd": "2026-12-24",
   "source": "국토교통부 아파트 매매 실거래가 자료",
   "trades": [
+    {
+      "date": "2026-12-03",
+      "area": "84.89",
+      "group": 84,
+      "price": 88800,
+      "floor": "3",
+      "cancelled": false,
+      "cancellationDate": null,
+      "firstSeenAt": "2026-12-24T07:06:11+09:00",
+      "registeredAt": "2026-12-24T07:06:11+09:00"
+    },
     {
       "date": "2026-11-28",
       "area": "113.04",
@@ -405,6 +416,15 @@
       ],
       "registered": [
         "2026-12-16T09:26:30+09:00"
+      ]
+    },
+    "7a9d91e784d7ef3eea674482a84ac01f558b7e02c8be5b0d8389c18ca310baa2": {
+      "date": "2026-12-03",
+      "firstSeen": [
+        "2026-12-24T07:06:11+09:00"
+      ],
+      "registered": [
+        "2026-12-24T07:06:11+09:00"
       ]
     }
   },

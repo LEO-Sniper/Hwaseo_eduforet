@@ -1,8 +1,8 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-31T11:06:52+09:00",
-  "periodStart": "2026-09-30",
-  "periodEnd": "2026-12-31",
+  "updatedAt": "2027-01-01T07:06:15+09:00",
+  "periodStart": "2026-10-01",
+  "periodEnd": "2027-01-01",
   "source": "국토교통부 아파트 매매 실거래가 자료",
   "trades": [
     {
